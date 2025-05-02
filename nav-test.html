@@ -1,0 +1,1484 @@
+/* Global Styles */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #34495e;
+    --accent-color: #3498db;
+    --text-color: #333;
+    --light-bg: #f5f6fa;
+    --white: #ffffff;
+    --section-bg: #f8f9fa;
+    --border-color: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--primary-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.nav-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.logo a {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #1976d2;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    filter: brightness(1.1);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Navigation Links with Gradient Colors */
+.nav-links a {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Different colors for each navigation button */
+.nav-links li:nth-child(1) a {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);  /* Light blue - Research */
+    color: #1976d2;
+}
+
+.nav-links li:nth-child(2) a {
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0);  /* Light pink - Projects */
+    color: #c2185b;
+}
+
+.nav-links li:nth-child(3) a {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);  /* Light green - Bootcamp */
+    color: #388e3c;
+}
+
+.nav-links li:nth-child(4) a {
+    background: linear-gradient(135deg, #f3e5f5, #e1bee7);  /* Light purple - Certifications */
+    color: #7b1fa2;
+}
+
+.nav-links li:nth-child(5) a {
+    background: linear-gradient(135deg, #ede7f6, #d1c4e9);  /* Light lavender - Publications */
+    color: #512da8;
+}
+
+.nav-links li:nth-child(6) a {
+    background: linear-gradient(135deg, #fff3e0, #ffe0b2);  /* Light orange - Experience */
+    color: #f57c00;
+}
+
+.nav-links li:nth-child(7) a {
+    background: linear-gradient(135deg, #64b5f6, #2196f3);  /* New bright blue gradient */
+    color: white;  /* White text for better contrast */
+}
+
+/* CV Button special styling */
+.nav-links a.cv-button {
+    background: linear-gradient(135deg, #f5f5f5, #e0e0e0);  /* Light gray */
+    color: #424242;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effects */
+.nav-links a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    filter: brightness(1.1);
+}
+
+.nav-links a.active {
+    background: var(--accent-color);
+    color: var(--white);
+}
+
+/* Hero Section */
+.hero {
+    padding-top: 8rem;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid rgba(255,255,255,0.8);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+    background: white;
+    flex-shrink: 0;
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-image:hover {
+    transform: scale(1.05);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero h2 {
+    color: var(--white);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.hero p {
+    color: var(--white);
+    opacity: 0.9;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Activities Section */
+.activities {
+    background: var(--primary-color);
+    padding: 1rem 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.activities-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    position: relative;
+}
+
+.activities-marquee {
+    display: flex;
+    animation: scroll 30s linear infinite;
+    white-space: nowrap;
+}
+
+.activities-marquee:hover {
+    animation-play-state: paused;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    margin-right: 2rem;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+}
+
+.activity-item:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+.activity-item i {
+    color: white;
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+.activity-item span {
+    color: white;
+    font-size: 1rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* Section Styles */
+section {
+    padding: 4rem 0;
+    position: relative;
+}
+
+.section-title {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* Section Background Colors */
+section {
+    padding: 4rem 0;
+    position: relative;
+}
+
+/* Hero section already has gradient background */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+}
+
+/* Research Section */
+.research {
+    background-color: #f0f7ff;  /* Light blue */
+}
+
+/* Projects Section */
+.projects {
+    background-color: #fff5f5;  /* Light pink */
+}
+
+/* Bootcamp Section */
+.bootcamp {
+    background-color: #f0fff4;  /* Light green */
+}
+
+/* Certifications Section */
+.certifications {
+    background-color: #fff0f6;  /* Light purple */
+}
+
+/* Publications Section */
+.publications {
+    background-color: #f5f0ff;  /* Light lavender */
+}
+
+/* Experience Section */
+.experience {
+    background-color: #fff7e6;  /* Light orange */
+}
+
+/* Contact Section */
+.contact {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.contact h2 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.contact-info p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1.5rem 0;
+    font-size: 1.2rem;
+    color: #1976d2;
+    font-weight: 500;
+}
+
+.contact-info i {
+    margin-right: 1rem;
+    color: #1976d2;
+    font-size: 1.4rem;
+}
+
+/* Contact link hover effect */
+.contact-info a {
+    color: #1976d2;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #0d47a1;
+    text-decoration: underline;
+}
+
+/* Update the Contact navigation button to match Home button */
+.nav-links li:nth-child(7) a {  /* Contact nav button */
+    background: linear-gradient(135deg, #64b5f6, #2196f3);  /* New bright blue gradient */
+    color: white;  /* White text for better contrast */
+}
+
+.nav-links li:nth-child(7) a:hover {
+    background: linear-gradient(135deg, #42a5f5, #1e88e5);  /* Slightly darker on hover */
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Make sure Home and Contact buttons match exactly */
+.nav-links li:nth-child(1) a,  /* Home button */
+.nav-links li:nth-child(7) a { /* Contact button */
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #1976d2;
+}
+
+.nav-links li:nth-child(1) a:hover,
+.nav-links li:nth-child(7) a:hover {
+    background: linear-gradient(135deg, #bbdefb, #90caf9);
+    color: #0d47a1;
+}
+
+/* Section Container Styles */
+.research, .projects, .bootcamp, .certifications, .publications, .experience, .contact {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+/* Add subtle transition between sections */
+section::before {
+    content: '';
+        position: absolute;
+    top: 0;
+        left: 0;
+        right: 0;
+    height: 4px;
+    background: linear-gradient(to right, transparent, var(--accent-color), transparent);
+    opacity: 0.3;
+}
+
+/* Section Items Background */
+.research-item, .project-item, .bootcamp-item, .certification-item {
+    background: rgba(255, 255, 255, 0.9);  /* Semi-transparent white */
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.publication-item, .timeline-content {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Info Background */
+.contact-info {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    .nav-links a {
+        width: 100%;
+        margin: 0.3rem 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-image {
+        margin-bottom: 1.5rem;
+    }
+
+    .activities-marquee {
+        animation: scroll 20s linear infinite;
+    }
+
+    .activity-item {
+        padding: 0.5rem 1rem;
+        margin-right: 1rem;
+    }
+
+    .nav-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .logo a {
+        font-size: 1.3rem;
+        padding: 0.4rem 1.2rem;
+    }
+
+    section {
+        padding: 3rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+
+    .profile-image {
+        width: 100px;
+        height: 100px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .activity-item {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    .activity-item i {
+        font-size: 1rem;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    .nav-content {
+        flex-direction: row;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        width: auto;
+    }
+
+    .hero {
+        padding-top: 4rem;
+    }
+}
+
+/* Tablet Devices */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .nav-content {
+        padding: 0.8rem;
+    }
+
+    .hero-content {
+        max-width: 90%;
+    }
+
+    .research-grid,
+    .projects-grid,
+    .bootcamp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.social-links {
+    margin-top: 1rem;
+    text-align: left;
+}
+
+.social-links a {
+    color: white;
+    margin: 0 1rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+    color: rgba(255,255,255,0.8);
+}
+
+/* Google Scholar */
+.social-links a[href*="scholar.google.com"] {
+    color: #4285F4;
+}
+
+/* LinkedIn */
+.social-links a[href*="linkedin.com"] {
+    color: #0077B5;
+}
+
+/* ResearchGate */
+.social-links a[href*="researchgate.net"] {
+    color: #00CCBB;
+}
+
+/* Email */
+.social-links a[href^="mailto:"] {
+    color: #EA4335;
+}
+
+/* YouTube */
+.social-links a[href*="youtube.com"] {
+    color: white !important;
+}
+
+.social-links a svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--accent-color);
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% { background-position: -100% 0; }
+    100% { background-position: 100% 0; }
+}
+
+/* Glassmorphism and Animation Styles for Section Items */
+.research-item, .project-item, .bootcamp-item, .certification-item, .publication-item, .timeline-content {
+    background: rgba(255, 255, 255, 0.25);  /* Transparent background */
+    backdrop-filter: blur(10px);  /* Glassy blur effect */
+    -webkit-backdrop-filter: blur(10px);  /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin: 1rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Research Items */
+.research-item {
+    background: linear-gradient(135deg, 
+        rgba(227, 242, 253, 0.7),
+        rgba(227, 242, 253, 0.3));
+}
+
+/* Project Items */
+.project-item {
+    background: linear-gradient(135deg, 
+        rgba(252, 228, 236, 0.7),
+        rgba(252, 228, 236, 0.3));
+}
+
+/* Bootcamp Items */
+.bootcamp-item {
+    background: linear-gradient(135deg, 
+        rgba(232, 245, 233, 0.7),
+        rgba(232, 245, 233, 0.3));
+}
+
+/* Certification Items */
+.certification-item {
+    background: linear-gradient(135deg, 
+        rgba(243, 229, 245, 0.7),
+        rgba(243, 229, 245, 0.3));
+}
+
+/* Publication Items */
+.publication-item {
+    background: linear-gradient(135deg, 
+        rgba(237, 231, 246, 0.7),
+        rgba(237, 231, 246, 0.3));
+}
+
+/* Timeline Items */
+.timeline-content {
+    background: linear-gradient(135deg, 
+        rgba(255, 243, 224, 0.7),
+        rgba(255, 243, 224, 0.3));
+}
+
+/* Glassy Hover Effect */
+.research-item:hover,
+.project-item:hover,
+.bootcamp-item:hover,
+.certification-item:hover,
+.publication-item:hover,
+.timeline-content:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 15px 45px rgba(31, 38, 135, 0.2);
+}
+
+/* Shining Animation */
+.research-item::before,
+.project-item::before,
+.bootcamp-item::before,
+.certification-item::before,
+.publication-item::before,
+.timeline-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+    transition: 0.5s;
+}
+
+/* Shine Animation on Hover */
+.research-item:hover::before,
+.project-item:hover::before,
+.bootcamp-item:hover::before,
+.certification-item:hover::before,
+.publication-item:hover::before,
+.timeline-content:hover::before {
+    left: 100%;
+}
+
+/* Pulsing Shadow Animation */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    }
+    50% {
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.25);
+    }
+    100% {
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    }
+}
+
+/* Apply Pulse Animation */
+.research-item,
+.project-item,
+.bootcamp-item,
+.certification-item,
+.publication-item,
+.timeline-content {
+    animation: pulse 3s infinite;
+}
+
+/* Text Styles for Better Contrast */
+.research-item h3,
+.project-item h3,
+.bootcamp-item h3,
+.certification-item h3,
+.publication-item h3,
+.timeline-content h3 {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.research-item p,
+.project-item p,
+.bootcamp-item p,
+.certification-item p,
+.publication-item p,
+.timeline-content p {
+    color: var(--text-color);
+    position: relative;
+    z-index: 1;
+}
+
+/* Ensure proper display on different browsers */
+@supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
+    .research-item,
+    .project-item,
+    .bootcamp-item,
+    .certification-item,
+    .publication-item,
+    .timeline-content {
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+    }
+}
+
+/* Fallback for browsers that don't support backdrop-filter */
+@supports not ((-webkit-backdrop-filter: none) or (backdrop-filter: none)) {
+    .research-item,
+    .project-item,
+    .bootcamp-item,
+    .certification-item,
+    .publication-item,
+    .timeline-content {
+        background: rgba(255, 255, 255, 0.9);
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* Remove all background patterns and overlays */
+.research::before,
+.projects::before,
+.bootcamp::before,
+.certifications::before,
+.publications::before,
+.experience::before,
+.contact::before {
+    display: none;
+}
+
+/* CV Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 800px;
+    position: relative;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.modal-header h2 {
+    margin: 0;
+    color: var(--primary-color);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-body {
+    margin-top: 20px;
+}
+
+.modal-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.download-btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+    .modal-content {
+        width: 95%;
+        margin: 10% auto;
+    }
+}
+
+/* Certifications Section */
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.certification-item {
+    padding: 2rem;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    backdrop-filter: blur(5px);
+    background: var(--white);
+}
+
+.certification-item:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    background: rgba(255,255,255,0.15);
+}
+
+.certification-item h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-weight: 600;
+    font-size: 1.3rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.certification-item p {
+    color: var(--text-color);
+    line-height: 1.6;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.certification-date {
+    color: rgba(255,255,255,0.8);
+    font-style: italic;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.certification-link {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    background: var(--accent-color);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.certification-link:hover {
+    background: rgba(255,255,255,0.3);
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Common Section Styles */
+.research, .projects, .bootcamp, .certifications, .publications, .experience {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+/* Section Grids */
+.research-grid, .projects-grid, .bootcamp-grid, .certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 0 auto;
+    max-width: 1000px;
+    justify-content: center;
+}
+
+/* Individual Items */
+.research-item, .project-item, .bootcamp-item, .certification-item {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Publications List */
+.publications-list {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.publication-item {
+    text-align: center;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Experience/Timeline Section */
+.timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.timeline-item {
+    text-align: center;
+    margin: 2rem auto;
+    max-width: 700px;
+}
+
+.timeline-content {
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+}
+
+/* Section Headings */
+.research h2, .projects h2, .bootcamp h2, 
+.certifications h2, .publications h2, .experience h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+}
+
+/* More specific selector for Contact navigation button */
+.navbar .nav-links li:nth-child(7) a,
+.nav-content .nav-links li:nth-child(7) a {
+    background: linear-gradient(135deg, #64b5f6, #2196f3) !important;  /* Bright blue gradient */
+    color: white !important;
+    border: none !important;
+}
+
+.navbar .nav-links li:nth-child(7) a:hover,
+.nav-content .nav-links li:nth-child(7) a:hover {
+    background: linear-gradient(135deg, #42a5f5, #1e88e5) !important;  /* Darker on hover */
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Remove any conflicting styles */
+.nav-links li:nth-child(7) a {
+    background: none;
+}
+
+/* Make sure there are no other styles overriding */
+.nav-links a[href="#contact"] {
+    background: linear-gradient(135deg, #64b5f6, #2196f3) !important;
+    color: white !important;
+}
+
+.nav-links a[href="#contact"]:hover {
+    background: linear-gradient(135deg, #42a5f5, #1e88e5) !important;
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 768px) {
+    /* Navigation */
+    .navbar {
+        padding: 0.5rem;
+    }
+
+    .nav-content {
+        flex-direction: column;
+        padding: 0.5rem;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.5rem;
+        padding: 0.5rem;
+        display: none; /* Hide by default on mobile */
+    }
+
+    .nav-links.active {
+        display: flex; /* Show when active */
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        width: 100%;
+        text-align: center;
+        padding: 0.8rem;
+    }
+
+    /* Mobile Menu Button */
+    .mobile-menu-btn {
+        display: block;
+        position: absolute;
+        right: 1rem;
+        top: 1rem;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.5rem;
+        cursor: pointer;
+        z-index: 1000;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding-top: 6rem;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem;
+    }
+
+    .profile-image {
+        margin: 0 auto 1rem;
+    }
+
+    /* Section Grids */
+    .research-grid,
+    .projects-grid,
+    .bootcamp-grid,
+    .certifications-grid {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    /* Section Items */
+    .research-item,
+    .project-item,
+    .bootcamp-item,
+    .certification-item,
+    .publication-item,
+    .timeline-content {
+        margin: 0.5rem;
+        padding: 1rem;
+    }
+
+    /* Publications */
+    .publications-list {
+        padding: 1rem;
+    }
+
+    .publication-item {
+        margin: 0.5rem auto;
+    }
+
+    /* Timeline */
+    .timeline {
+        padding: 1rem;
+    }
+
+    .timeline-item {
+        margin: 1rem auto;
+    }
+
+    /* Contact */
+    .contact-info {
+        padding: 1rem;
+        margin: 0.5rem;
+    }
+
+    /* Section Titles */
+    section h2 {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Text Adjustments */
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.3rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Small Mobile Devices */
+@media screen and (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+
+    .contact-info p {
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 2rem 1rem;
+    }
+}
+
+/* Add to your HTML file */
+
+/* Hide mobile menu button on desktop */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #222 !important; /* Dark icon for visibility */
+    cursor: pointer;
+    position: absolute;
+    left: 1.5rem; /* <-- left side */
+    top: 1.2rem;
+    z-index: 1100;
+    background: #fff; /* White background for the button */
+    border-radius: 50%;
+    padding: 0.3em 0.5em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Mobile styles */
+@media (max-width: 900px) {
+    .nav-content {
+        position: relative;
+        justify-content: flex-start;
+    }
+    .mobile-menu-btn {
+        display: flex;
+    }
+    .logo {
+        margin-left: 60px; /* Add space for the hamburger */
+    }
+    .nav-links {
+        display: none !important;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #fff;
+        width: 100%;
+        padding: 1rem 0;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .nav-links.show {
+        display: flex !important;
+    }
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        margin: 0.5rem 0;
+    }
+    .nav-links a {
+        width: 90%;
+        margin: 0 auto;
+        display: block;
+        color: #222;
+        background: #f0f0f0;
+        border-radius: 8px;
+        padding: 0.7em 0;
+        font-weight: 600;
+        transition: background 0.2s, color 0.2s;
+    }
+    .nav-links a:hover {
+        background: #1976d2;
+        color: #fff;
+    }
+}
+
+/* Hamburger animation when menu is open */
+.mobile-menu-btn.active .hamburger {
+    background: transparent;
+}
+.mobile-menu-btn.active .hamburger::before {
+    transform: translateY(9px) rotate(45deg);
+}
+.mobile-menu-btn.active .hamburger::after {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Hamburger icon (three lines) */
+.hamburger {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: red; /* Red color for hamburger lines */
+    position: relative;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: red; /* Red color for hamburger lines */
+    position: absolute;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+.hamburger::before {
+    top: -9px;
+}
+.hamburger::after {
+    top: 9px;
+}
+
+/* Hamburger menu button */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    left: 1.5rem;
+    top: 1.2rem;
+    z-index: 1100;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+/* Hamburger icon (three lines) */
+.hamburger {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: red; /* Red color for hamburger lines */
+    position: relative;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: red; /* Red color for hamburger lines */
+    position: absolute;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+.hamburger::before {
+    top: -9px;
+}
+.hamburger::after {
+    top: 9px;
+}
+
+/* Hamburger menu button */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    left: 1.5rem;
+    top: 1.2rem;
+    z-index: 1100;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+/* Hamburger icon (three lines) */
+.hamburger {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: red; /* Red color for hamburger lines */
+    position: relative;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: red; /* Red color for hamburger lines */
+    position: absolute;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+.hamburger::before {
+    top: -9px;
+}
+.hamburger::after {
+    top: 9px;
+}
+
+/* Mobile styles */
+@media (max-width: 900px) {
+    .nav-content {
+        position: relative;
+        justify-content: flex-start;
+    }
+    .mobile-menu-btn {
+        display: flex;
+    }
+    .logo {
+        margin-left: 60px; /* Add space for the hamburger */
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #fff;
+        width: 100%;
+        padding: 1rem 0;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .nav-links.show {
+        display: flex;
+    }
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        margin: 0.5rem 0;
+    }
+    .nav-links a {
+        width: 90%;
+        margin: 0 auto;
+        display: block;
+        color: #222;
+        background: #f0f0f0;
+        border-radius: 8px;
+        padding: 0.7em 0;
+        font-weight: 600;
+        transition: background 0.2s, color 0.2s;
+    }
+    .nav-links a:hover {
+        background: #1976d2;
+        color: #fff;
+    }
+}
+
+/* Hamburger animation when menu is open */
+.mobile-menu-btn.active .hamburger {
+    background: transparent;
+}
+.mobile-menu-btn.active .hamburger::before {
+    transform: translateY(9px) rotate(45deg);
+}
+.mobile-menu-btn.active .hamburger::after {
+    transform: translateY(-9px) rotate(-45deg);
+}
